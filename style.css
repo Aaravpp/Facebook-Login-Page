@@ -63,3 +63,14 @@ body{
 .form-box button:hover{
     background: #1877f2;
 }
+.form-box a{
+    color: #166fe5;
+    font-size: 14px;
+    text-decoration: none;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    display: block;
+}
+.form-box a:hover{
+    text-decoration: underline;
+}
