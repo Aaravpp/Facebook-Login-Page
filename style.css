@@ -48,3 +48,18 @@ body{
 .form-box input:focus{
     box-shadow: 0px 0px 1px 1px rgb(22, 111, 229);
 }
+.form-box button{
+    width: 100%;
+    margin-bottom: 15px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    padding: 13px 0;
+    cursor: pointer;
+    background: #166fe5;
+}
+.form-box button:hover{
+    background: #1877f2;
+}
